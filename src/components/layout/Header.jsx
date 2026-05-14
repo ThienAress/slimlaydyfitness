@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Dumbbell } from "lucide-react";
 import navItems from "../../data/navItems";
-import Logo from "../../assets/logo/logo.svg";
+import Logo from "../../assets/logo/logo.png";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -17,13 +17,13 @@ const Header = () => {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 border-b ${
           scrolled
-            ? "bg-black/60 backdrop-blur-md border-b border-white/10"
-            : "bg-transparent"
+            ? "bg-black/60 backdrop-blur-md border-white/10"
+            : "bg-transparent border-transparent"
         }`}
       >
-        <div className="container-custom py-4">
+        <div className="container-custom py-6">
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center justify-between w-full gap-6">
             {/* Left menus */}
