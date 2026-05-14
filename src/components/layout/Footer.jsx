@@ -75,7 +75,7 @@ const Footer = () => {
             <ul className="space-y-3">
               {['Personal Training', 'Cardio & HIIT', 'Boxing', 'Giảm mỡ', 'Săn chắc vóc dáng'].map(item => (
                 <li key={item}>
-                  <a href="#" className="text-white/70 hover:text-primary transition-colors text-sm">{item}</a>
+                  <a href="#services" className="text-white/70 hover:text-primary transition-colors text-sm">{item}</a>
                 </li>
               ))}
             </ul>

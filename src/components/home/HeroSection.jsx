@@ -69,7 +69,11 @@ const HeroSection = () => {
               Không gian riêng tư, huấn luyện 1:1, tôn vinh vẻ đẹp và sự tự tin.
             </p>
             <div className="flex flex-col sm:flex-row gap-4" data-aos="fade-up" data-aos-delay="300">
-              <Button variant="primary" className="gap-2">
+              <Button 
+                variant="primary" 
+                className="gap-2"
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              >
                 ĐẶT LỊCH NGAY <ArrowRight size={18} />
               </Button>
               <Button
